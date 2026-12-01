@@ -71,6 +71,14 @@ screenshots:
       cs: Kontakty v tmavém režimu s adresou, e-mailem, telefonem a lidmi, se kterými mluvit
       en: The contact page in dark mode with the address, e-mail, phone and the people to talk to
 releases:
+  - version: 0.4.0
+    tag: v0.4.0
+    generation: app/v2
+    stackProfile: content@2027.04
+    stack: astro
+    bun: 1.4.4
+    commit: 5903ae0a004d912a7a319357edffc5c68f3f0cd7
+    artifactDigest: null
   - version: 0.3.0
     tag: v0.3.0
     generation: app/v2

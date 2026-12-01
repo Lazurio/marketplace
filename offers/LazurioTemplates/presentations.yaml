@@ -79,6 +79,14 @@ screenshots:
       cs: Slide s videem a tlačítky přehrávání
       en: A video slide with its playback buttons
 releases:
+  - version: 0.5.0
+    tag: v0.5.0
+    generation: app/v1
+    stackProfile: app@2027.04
+    stack: vite-react
+    bun: 1.4.4
+    commit: c4ea089c3e50e7bfa3de4e130ea90a939ffcf235
+    artifactDigest: null
   - version: 0.4.0
     tag: v0.4.0
     generation: app/v1

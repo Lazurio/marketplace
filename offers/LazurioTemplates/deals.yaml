@@ -85,6 +85,14 @@ screenshots:
       cs: Statistiky se srovnáním s předchozím obdobím a žebříčkem obchodníků
       en: Statistics against the previous period with the salesperson leaderboard
 releases:
+  - version: 0.4.0
+    tag: v0.4.0
+    generation: app/v3
+    stackProfile: app-data@2027.04
+    stack: vite-react
+    bun: 1.4.4
+    commit: d4e3d98dd5692ba4f4ed7309e72923522541c451
+    artifactDigest: null
   - version: 0.3.0
     tag: v0.3.0
     generation: app/v3
