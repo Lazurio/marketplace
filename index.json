@@ -126,6 +126,16 @@
       ],
       "releases": [
         {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "generation": "app/v3",
+          "stackProfile": "app-data@2027.04",
+          "stack": "vite-react",
+          "bun": "1.4.4",
+          "commit": "d4e3d98dd5692ba4f4ed7309e72923522541c451",
+          "artifactDigest": null
+        },
+        {
           "version": "0.3.0",
           "tag": "v0.3.0",
           "generation": "app/v3",
@@ -292,6 +302,16 @@
       ],
       "releases": [
         {
+          "version": "2.3.0",
+          "tag": "v2.3.0",
+          "generation": "app/v1",
+          "stackProfile": "content@2027.04",
+          "stack": "astro",
+          "bun": "1.4.4",
+          "commit": "216d566da670ccf77dd2a3032a794e0802123363",
+          "artifactDigest": null
+        },
+        {
           "version": "2.2.0",
           "tag": "v2.2.0",
           "generation": "app/v1",
@@ -448,6 +468,16 @@
       ],
       "releases": [
         {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "generation": "app/v2",
+          "stackProfile": "content@2027.04",
+          "stack": "astro-starlight",
+          "bun": "1.4.4",
+          "commit": "f38053920ab85045c5bb080731208c1660d4f69c",
+          "artifactDigest": null
+        },
+        {
           "version": "0.3.0",
           "tag": "v0.3.0",
           "generation": "app/v2",
@@ -579,6 +609,16 @@
         }
       ],
       "releases": [
+        {
+          "version": "4.4.0",
+          "tag": "v4.4.0",
+          "generation": "app/v3",
+          "stackProfile": "app-data@2027.04",
+          "stack": "vite-react",
+          "bun": "1.4.4",
+          "commit": "297bd5d8d27cee60dcb1ce88b88cdf88970ad8fc",
+          "artifactDigest": null
+        },
         {
           "version": "4.3.0",
           "tag": "v4.3.0",
@@ -765,6 +805,16 @@
         }
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "tag": "v0.5.0",
+          "generation": "app/v1",
+          "stackProfile": "app@2027.04",
+          "stack": "vite-react",
+          "bun": "1.4.4",
+          "commit": "c4ea089c3e50e7bfa3de4e130ea90a939ffcf235",
+          "artifactDigest": null
+        },
         {
           "version": "0.4.0",
           "tag": "v0.4.0",
@@ -962,6 +1012,16 @@
       ],
       "releases": [
         {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "generation": "app/v3",
+          "stackProfile": "app-data@2027.04",
+          "stack": "vite-react",
+          "bun": "1.4.4",
+          "commit": "27e8b107ad24980524d9b8c5b3e65875d26c3984",
+          "artifactDigest": null
+        },
+        {
           "version": "0.3.2",
           "tag": "v0.3.2",
           "generation": "app/v3",
@@ -1114,6 +1174,16 @@
       ],
       "releases": [
         {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "generation": "app/v3",
+          "stackProfile": "app-data@2027.04",
+          "stack": "vite-react",
+          "bun": "1.4.4",
+          "commit": "5d2dc554679b6dec831da83c8410acf242fb8c7f",
+          "artifactDigest": null
+        },
+        {
           "version": "0.3.0",
           "tag": "v0.3.0",
           "generation": "app/v3",
@@ -1262,6 +1332,16 @@
         }
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "tag": "v0.4.0",
+          "generation": "app/v2",
+          "stackProfile": "content@2027.04",
+          "stack": "astro",
+          "bun": "1.4.4",
+          "commit": "5903ae0a004d912a7a319357edffc5c68f3f0cd7",
+          "artifactDigest": null
+        },
         {
           "version": "0.3.0",
           "tag": "v0.3.0",

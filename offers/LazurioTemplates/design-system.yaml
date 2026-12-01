@@ -76,6 +76,14 @@ screenshots:
       cs: Stejná obrazovka aplikace v tmavém režimu
       en: The same app screen in dark mode
 releases:
+  - version: 2.3.0
+    tag: v2.3.0
+    generation: app/v1
+    stackProfile: content@2027.04
+    stack: astro
+    bun: 1.4.4
+    commit: 216d566da670ccf77dd2a3032a794e0802123363
+    artifactDigest: null
   - version: 2.2.0
     tag: v2.2.0
     generation: app/v1

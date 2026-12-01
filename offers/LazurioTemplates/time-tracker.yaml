@@ -67,6 +67,14 @@ screenshots:
       cs: Koncept se změněnými záznamy před publikací
       en: A draft with the changed entries before publishing
 releases:
+  - version: 0.4.0
+    tag: v0.4.0
+    generation: app/v3
+    stackProfile: app-data@2027.04
+    stack: vite-react
+    bun: 1.4.4
+    commit: 5d2dc554679b6dec831da83c8410acf242fb8c7f
+    artifactDigest: null
   - version: 0.3.0
     tag: v0.3.0
     generation: app/v3
