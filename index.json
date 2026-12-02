@@ -610,6 +610,16 @@
       ],
       "releases": [
         {
+          "version": "4.5.0",
+          "tag": "v4.5.0",
+          "generation": "app/v3",
+          "stackProfile": "app-data@2027.05",
+          "stack": "vite-react",
+          "bun": "1.4.4",
+          "commit": "c52d8278d8d58c852aac2d0e039202c64945c992",
+          "artifactDigest": null
+        },
+        {
           "version": "4.4.0",
           "tag": "v4.4.0",
           "generation": "app/v3",
