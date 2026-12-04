@@ -2,7 +2,8 @@
 # LazurioTemplates. Release 0.1.0 was published on 2026-11-25 as the annotated
 # tag v0.1.0; 0.2.0 (quotes, payment-plan forecast, statistics) on
 # 2026-11-26 as v0.2.0; 0.3.0 (a quieter, denser look and UX fixes, the same
-# data) on 2026-11-28 as v0.3.0. Its Czech name (Obchodní případy) and screens with a
+# data) on 2026-11-28 as v0.3.0; 0.5.0 (Lazurio's own App look on the design
+# system 3.0.0, the same data) on 2026-12-04 as v0.5.0. Its Czech name (Obchodní případy) and screens with a
 # locale wait for the Lazurio release that reads them (v0.1.21,
 # LazurioPlatform#908), as
 # for the other offers; until then one name and the Czech set without a locale.
@@ -85,6 +86,14 @@ screenshots:
       cs: Statistiky se srovnáním s předchozím obdobím a žebříčkem obchodníků
       en: Statistics against the previous period with the salesperson leaderboard
 releases:
+  - version: 0.5.0
+    tag: v0.5.0
+    generation: app/v3
+    stackProfile: app-data@2027.04
+    stack: vite-react
+    bun: 1.4.4
+    commit: d4a56f231343e8ed3fb3bd12ba279f97ef0d7e88
+    artifactDigest: null
   - version: 0.4.0
     tag: v0.4.0
     generation: app/v3
