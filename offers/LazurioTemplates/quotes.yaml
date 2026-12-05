@@ -1,7 +1,9 @@
 # Quotes, a template of the Marketplace (plan DEV-6593), published by
 # LazurioTemplates. Release 0.1.0 was published on 2026-11-10 as the annotated
-# tag v0.1.0. Its Czech name (Cenové nabídky) and screens with a locale wait for
-# the Lazurio release that reads them (v0.1.21, LazurioPlatform#908).
+# tag v0.1.0; 0.5.0 (Lazurio's own App look, a clearer quote, Getting started)
+# on 2026-12-05 as v0.5.0, with the price list's stone so it does not look
+# like Deals in Apps. Its Czech name (Cenové nabídky) and screens with a locale
+# wait for the Lazurio release that reads them (v0.1.21, LazurioPlatform#908).
 schemaVersion: lazurio.marketplace.offer.v1
 id: quotes
 section: app-templates
@@ -10,7 +12,7 @@ module: quotes
 repository: LazurioTemplates/quotes
 publisher: LazurioTemplates
 license: MIT
-stone: deal
+stone: pricebook
 pricing: free
 summary:
   cs: "Ceník a cenové nabídky pro zákazníky: DPH spočítané na haléř, verze, tisk do PDF a připravený e-mail."
@@ -81,6 +83,14 @@ screenshots:
       cs: Tisková stránka nabídky pro uložení do PDF
       en: The print page of a quote, to save as PDF
 releases:
+  - version: 0.5.0
+    tag: v0.5.0
+    generation: app/v3
+    stackProfile: app-data@2027.04
+    stack: vite-react
+    bun: 1.4.4
+    commit: 57d1f147cf6ddf0bd032dd6f88a4df2926f33d1a
+    artifactDigest: null
   - version: 0.4.0
     tag: v0.4.0
     generation: app/v3
