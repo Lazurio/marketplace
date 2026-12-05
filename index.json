@@ -322,6 +322,16 @@
       ],
       "releases": [
         {
+          "version": "3.1.1",
+          "tag": "v3.1.1",
+          "generation": "app/v1",
+          "stackProfile": "content@2027.04",
+          "stack": "astro",
+          "bun": "1.4.4",
+          "commit": "215d3a156d60683d2acc0155f1e98eed5347728f",
+          "artifactDigest": null
+        },
+        {
           "version": "3.1.0",
           "tag": "v3.1.0",
           "generation": "app/v1",
@@ -1206,8 +1216,8 @@
         {
           "path": "docs/screenshots/cs/time-tracker-today.webp",
           "alt": {
-            "cs": "Dnes: běžící časovač, ruční zápis času a záznamy týdne",
-            "en": "Today: the running timer, time written by hand and the week's entries"
+            "cs": "Dnes: běžící časovač v modrém pásu, hodiny za dnešek a týden a záznamy týdne",
+            "en": "Today: the running timer in the deep band, today's and this week's hours and the week's entries"
           }
         },
         {
@@ -1233,6 +1243,16 @@
         }
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "tag": "v0.5.0",
+          "generation": "app/v3",
+          "stackProfile": "app-data@2027.04",
+          "stack": "vite-react",
+          "bun": "1.4.4",
+          "commit": "271ad713342d512a04a3da653cd51f12035e55fe",
+          "artifactDigest": null
+        },
         {
           "version": "0.4.0",
           "tag": "v0.4.0",

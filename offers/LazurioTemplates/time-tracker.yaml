@@ -52,8 +52,8 @@ seeds:
 screenshots:
   - path: docs/screenshots/cs/time-tracker-today.webp
     alt:
-      cs: "Dnes: běžící časovač, ruční zápis času a záznamy týdne"
-      en: "Today: the running timer, time written by hand and the week's entries"
+      cs: "Dnes: běžící časovač v modrém pásu, hodiny za dnešek a týden a záznamy týdne"
+      en: "Today: the running timer in the deep band, today's and this week's hours and the week's entries"
   - path: docs/screenshots/cs/time-tracker-overview.webp
     alt:
       cs: "Přehled týdne: hodiny celkem a k fakturaci, hodiny po dnech a dny bez záznamu"
@@ -67,6 +67,14 @@ screenshots:
       cs: Koncept se změněnými záznamy před publikací
       en: A draft with the changed entries before publishing
 releases:
+  - version: 0.5.0
+    tag: v0.5.0
+    generation: app/v3
+    stackProfile: app-data@2027.04
+    stack: vite-react
+    bun: 1.4.4
+    commit: 271ad713342d512a04a3da653cd51f12035e55fe
+    artifactDigest: null
   - version: 0.4.0
     tag: v0.4.0
     generation: app/v3
