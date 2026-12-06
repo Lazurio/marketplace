@@ -1,7 +1,9 @@
 # Design System, the second template of the Marketplace (plan DEV-6593), published by
 # LazurioTemplates with a clean history (decided 2026-11-03). Release 1.0.0 was
 # published on 2026-11-03, 2.0.0 on 2026-11-09, 3.0.0 (Lazurio's own App
-# look) and 3.1.0 (Getting started) on 2026-12-04, each as an annotated tag.
+# look) and 3.1.0 (Getting started) on 2026-12-04, each as an annotated tag;
+# 3.2.0 (the adoption into a personal space as the module `brand`,
+# LazurioPlatform root decision 0261; the kit does not change) on 2026-12-06.
 # The card follows 3.1.0; its
 # screens per language wait for the Lazurio release that reads locale (v0.1.21,
 # LazurioPlatform#908), until then the Czech set without one.
@@ -78,6 +80,14 @@ screenshots:
       cs: Stejná obrazovka aplikace v tmavém režimu
       en: The same app screen in dark mode
 releases:
+  - version: 3.2.0
+    tag: v3.2.0
+    generation: app/v1
+    stackProfile: content@2027.04
+    stack: astro
+    bun: 1.4.4
+    commit: 860735b6f61375d89fe58e517637b1905d525822
+    artifactDigest: null
   - version: 3.1.1
     tag: v3.1.1
     generation: app/v1

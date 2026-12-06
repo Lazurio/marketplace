@@ -332,6 +332,16 @@
       ],
       "releases": [
         {
+          "version": "3.2.0",
+          "tag": "v3.2.0",
+          "generation": "app/v1",
+          "stackProfile": "content@2027.04",
+          "stack": "astro",
+          "bun": "1.4.4",
+          "commit": "860735b6f61375d89fe58e517637b1905d525822",
+          "artifactDigest": null
+        },
+        {
           "version": "3.1.1",
           "tag": "v3.1.1",
           "generation": "app/v1",
