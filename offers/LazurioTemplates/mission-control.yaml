@@ -4,7 +4,9 @@
 # 2026-11-09 and 4.1.2 on 2026-11-11, each as an annotated tag. The card follows
 # 4.1.2, with the screens of 4.1.1, which did not change; its screens per
 # language wait for the Lazurio release that reads locale (v0.1.21,
-# LazurioPlatform#908), until then the Czech set without one.
+# LazurioPlatform#908), until then the Czech set without one. 4.6.0 on
+# 2026-12-06 as v4.6.0: the adoption into a personal space as well as an
+# Organization (LazurioPlatform root decision 0261); the App does not change.
 schemaVersion: lazurio.marketplace.offer.v1
 id: mission-control
 section: app-templates
@@ -70,6 +72,14 @@ screenshots:
       cs: Koncept se změněnými záznamy před publikací
       en: A draft with the changed records before publishing
 releases:
+  - version: 4.6.0
+    tag: v4.6.0
+    generation: app/v3
+    stackProfile: app-data@2027.05
+    stack: vite-react
+    bun: 1.4.4
+    commit: 7ddd514f4628b8d47d1425c2d20a6e97491cef60
+    artifactDigest: null
   - version: 4.5.0
     tag: v4.5.0
     generation: app/v3
