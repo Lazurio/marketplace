@@ -1398,40 +1398,50 @@
         {
           "path": "docs/screenshots/cs/home.webp",
           "alt": {
-            "cs": "Úvodní stránka ukázkového webu vymyšlené firmy Example",
-            "en": "The home page of the example website of the invented company Example"
+            "cs": "Úvodní stránka ukázkového webu vymyšlené marketingové agentury Example s fotkou a čísly v zeleném pásu",
+            "en": "The home page of the example website of the invented marketing agency Example with a photograph and figures on a green band"
           }
         },
         {
           "path": "docs/screenshots/cs/services.webp",
           "alt": {
-            "cs": "Přehled služeb s cenami",
-            "en": "The overview of services with their prices"
+            "cs": "Přehled služeb jako karty s fotkou a cenou",
+            "en": "The overview of services as cards with a photograph and a price"
           }
         },
         {
           "path": "docs/screenshots/cs/service.webp",
           "alt": {
-            "cs": "Stránka služby s cenou, tím, co zákazník dostane, a jak spolupráce probíhá",
-            "en": "A service's page with its price, what the customer gets and how the work goes"
+            "cs": "Stránka služby s fotkou vedle nadpisu a cenou",
+            "en": "A service's page with a photograph beside its heading and its price"
           }
         },
         {
           "path": "docs/screenshots/cs/news.webp",
           "alt": {
-            "cs": "Aktualita s grafem",
-            "en": "A news item with a chart"
+            "cs": "Aktualita se širokou fotkou pod nadpisem",
+            "en": "A news item with a wide photograph below its heading"
           }
         },
         {
           "path": "docs/screenshots/cs/contact.webp",
           "alt": {
-            "cs": "Kontakty v tmavém režimu s adresou, e-mailem, telefonem a lidmi, se kterými mluvit",
-            "en": "The contact page in dark mode with the address, e-mail, phone and the people to talk to"
+            "cs": "Kontakty v tmavém režimu s adresou, e-mailem, telefonem a lidmi, se kterými mluvit, s iniciálami",
+            "en": "The contact page in dark mode with the address, e-mail, phone and the people to talk to, with their initials"
           }
         }
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "tag": "v0.5.0",
+          "generation": "app/v2",
+          "stackProfile": "content@2027.04",
+          "stack": "astro",
+          "bun": "1.4.4",
+          "commit": "4dcf77ed75ccfa5f2e16dd64ebe202bd88b95f8c",
+          "artifactDigest": null
+        },
         {
           "version": "0.4.0",
           "tag": "v0.4.0",
