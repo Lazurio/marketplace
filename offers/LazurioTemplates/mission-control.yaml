@@ -7,8 +7,10 @@
 # LazurioPlatform#908), until then the Czech set without one. 4.6.0 on
 # 2026-12-06 as v4.6.0: the adoption into a personal space as well as an
 # Organization (LazurioPlatform root decision 0261); the App does not change.
-# 4.6.1 on 2026-12-06 as v4.6.1: the stack profile app-data@2027.06
-# (module-kit v0.10.0, the App's side of the view preview of a Module version).
+# 4.6.1 on 2026-12-06 is not listed: its tag v4.6.1 is lightweight. 4.6.2 on
+# 2026-12-08 as v4.6.2 is the same App under an annotated tag: the stack
+# profile app-data@2027.06 (module-kit v0.10.0, the App's side of the view
+# preview of a Module version).
 schemaVersion: lazurio.marketplace.offer.v1
 id: mission-control
 section: app-templates
@@ -74,13 +76,13 @@ screenshots:
       cs: Koncept se změněnými záznamy před publikací
       en: A draft with the changed records before publishing
 releases:
-  - version: 4.6.1
-    tag: v4.6.1
+  - version: 4.6.2
+    tag: v4.6.2
     generation: app/v3
     stackProfile: app-data@2027.06
     stack: vite-react
     bun: 1.4.4
-    commit: 098730d68d9728cd431d3ece16bfd0a95dc56cd1
+    commit: 86e2c373210908cf7386d1caaced783b2158afca
     artifactDigest: null
   - version: 4.6.0
     tag: v4.6.0
