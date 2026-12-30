@@ -75,6 +75,14 @@ screenshots:
       cs: Hledání, které najde pojem i podle jeho jiného názvu
       en: Search that finds a term by its other name too
 releases:
+  - version: 0.4.1
+    tag: v0.4.1
+    generation: app/v2
+    stackProfile: content@2027.04
+    stack: astro-starlight
+    bun: 1.5.0
+    commit: 7a1fc579504470b8d2c7fa1f49e9b75d5e96e297
+    artifactDigest: null
   - version: 0.4.0
     tag: v0.4.0
     generation: app/v2
