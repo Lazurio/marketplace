@@ -83,6 +83,14 @@ screenshots:
       cs: Tisková stránka nabídky pro uložení do PDF
       en: The print page of a quote, to save as PDF
 releases:
+  - version: 0.5.1
+    tag: v0.5.1
+    generation: app/v3
+    stackProfile: app-data@2027.04
+    stack: vite-react
+    bun: 1.5.0
+    commit: 6869ac5b17825366878de397df5eae7770bb31bf
+    artifactDigest: null
   - version: 0.5.0
     tag: v0.5.0
     generation: app/v3
