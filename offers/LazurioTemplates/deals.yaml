@@ -6,7 +6,8 @@
 # system 3.0.0, the same data) on 2026-12-04 as v0.5.0; 0.6.0 (Getting
 # started) the same day as v0.6.0; 0.7.0 (the adoption into a personal space
 # as well as an Organization, LazurioPlatform root decision 0261; the App does
-# not change) on 2026-12-06 as v0.7.0. Its Czech name (Obchodní případy) and screens with a
+# not change) on 2026-12-06 as v0.7.0; 0.9.0 (corrections of quotes, payment
+# plans and amounts, Bun 1.5.0) on 2026-12-30 as v0.9.0. Its Czech name (Obchodní případy) and screens with a
 # locale wait for the Lazurio release that reads them (v0.1.21,
 # LazurioPlatform#908), as
 # for the other offers; until then one name and the Czech set without a locale.
@@ -89,6 +90,14 @@ screenshots:
       cs: Statistiky se srovnáním s předchozím obdobím a žebříčkem obchodníků
       en: Statistics against the previous period with the salesperson leaderboard
 releases:
+  - version: 0.9.0
+    tag: v0.9.0
+    generation: app/v3
+    stackProfile: app-data@2027.06
+    stack: vite-react
+    bun: 1.5.0
+    commit: 72f2eda6d7f6538269cad5486bf7deccd53a683f
+    artifactDigest: null
   - version: 0.7.0
     tag: v0.7.0
     generation: app/v3
